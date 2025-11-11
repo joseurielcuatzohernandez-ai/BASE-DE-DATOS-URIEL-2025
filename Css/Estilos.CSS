@@ -1,0 +1,205 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(91, 243, 44);
+}
+body{
+    background-image: url("../Imagenes/logo.3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.cab_nav{
+  width: 100%;
+    padding: 20px;
+    text-align: left;
+    position: fixed;
+    top: 0;
+    display: flex;       /* permite alineación */
+    align-items: center; /* centra verticalmente logo y nombre */
+    gap: 10px;  /* espacio entre logo y nombre */
+    background-color: rgb(97, 138, 170); /* fondo semitransparente */
+    z-index: 1000; /* asegura que esté por encima de otros elementos */
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1); /* línea sutil en la parte inferior */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);  
+}
+.cab_nav ul{
+    margin-left: auto;   /* empuja el menú a la derecha */
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+}
+.cab_nav ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 10px 20px;
+    color: turquoise;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+    transform: none;
+}
+.cab_nav ul li a{
+    text-decoration: none;
+    color:white;
+}
+.nomb_logo{
+    margin: 0;
+    padding: 0 10px;
+    color: white;
+    font-size: 30px;
+    display: inline-block;
+    position: static; /* elimina posicionamiento previo */
+}
+
+.logo_img{  
+    width: 80px;
+    height: auto;
+     background: transparent !important; /* asegura que el contenedor no pinte fondo */
+     display: block;
+     /* fallback opcional si no puedes cambiar la imagen (funciona mejor sobre fondos claros) */
+     mix-blend-mode: screen; /* prueba quitar si da resultados raros */
+    position: static; /* participa en el flujo flex */
+    transform: none; /* sin transformaciones adicionales */
+    mix-blend-mode: normal; /* asegura modo de mezcla normal */
+}
+.contenedor{
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    width: 70%;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    text-align: justify;
+}
+.titulo_cont{
+    text-align: center;
+    font-size: 40px;
+    padding: 20px, 10px;
+    
+}
+.parrafo_cont{
+    font-size: 20px;
+    text-align: justify;
+}
+.video{
+    position: fixed;
+    min-width: 100%;
+    min-width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+    z-index: -1;
+    }
+.foot{
+    width: 100%;
+    background-color:rgba(0,0,0,1);
+    margin-top: 41%;
+    width: 100%;
+    padding: 20px 0;
+    position: relative;
+}
+.foot_2{
+    width: 100%;
+    background-color:rgba(0,0,0,1);
+    margin-top: 5%;
+    width: 100%;
+    padding: 10px 0;
+    position: relative;
+}
+.foot_p{
+    color: #fff;
+    text-align: center;
+}
+.marca{
+background-color: rgb(21, 88, 230,0.7);
+}
+.imagen_fondo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+}
+.imagen_fondo_jpg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter:brightness(80%)
+}
+.formulario_ing{
+    width: 500px;
+    margin:auto;
+    padding: 20px;
+    z-index: 10;
+    max-width: 100%;
+    box-shadow: 0 0 20px 1px rgba(0, 0, 0, 0.4);
+    position: relative;
+    background: rgba(255,255,255,0.4);
+    margin-top: 150px;
+
+}
+.info_h2{
+    text-align: center;
+    font-family: ´Arial Black´, Gadget, sans-serif;
+    margin-top: 0;
+    color:#000;
+}
+.formula, .enviar{
+display: block;
+padding: 20px;
+width: 100%;
+margin: 30px 0px;
+font-size: 20px;
+border: none;
+}
+.enviar {
+  display: block;
+  padding: 20px;
+  width: 100%;
+  margin: 30px 0px;
+  font-size: 20px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 30px;
+  background: linear-gradient(270deg, #0088ff, #ff00cc, #0088ff);
+  background-size: 200% 200%;
+  animation: moverDegradado 4s ease infinite;
+  opacity: 0.95;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(255, 0, 204, 0.6),
+              0 0 25px rgba(0, 136, 255, 0.4);
+}
+
+.enviar:hover {
+  opacity: 1;
+  transform: scale(1.08);
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(255, 0, 204, 0.8),
+              0 0 35px rgba(0, 136, 255, 0.6);
+}
+
+@keyframes moverDegradado {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

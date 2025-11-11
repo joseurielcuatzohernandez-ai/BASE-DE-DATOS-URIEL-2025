@@ -1,0 +1,185 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 100%;
+    background-color: gray;
+  }
+.cab_nav{
+width: 100%;
+    padding: 20px;
+    text-align: left;
+    position: fixed;
+    top: 0;
+    display: flex;       /* permite alineación */
+    align-items: center; /* centra verticalmente logo y nombre */
+    gap: 10px;  /* espacio entre logo y nombre */
+    background-color: rgb(97, 138, 170); /* fondo semitransparente */
+    z-index: 1000; /* asegura que esté por encima de otros elementos */
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1); /* línea sutil en la parte inferior */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);   
+}
+    
+.cab_nav ul{
+    margin-left: auto;   /* empuja el menú a la derecha */
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+  }
+.cab_nav ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 10px 20px;
+    color: turquoise;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+    transform: none;
+}
+.cab_nav ul li a{
+    text-decoration: none;
+    color:white;
+}
+.nomb_logo{
+ margin: 0;
+    padding: 0 10px;
+    color: white;
+    font-size: 30px;
+    display: inline-block;
+    position: static; /* elimina posicionamiento previo */
+}
+
+.logo_img{  
+    width: 80px;
+     height: auto;
+    position: static; /* participa en el flujo flex */
+    transform: none; /* sin transformaciones adicionales */
+    
+}
+.fondo_p{
+    margin-top: 100px; /* espacio para la cabecera fija */
+    width: 100%;
+    height: 100vh;
+    background-image: url("../Imagenes/fondo_p_info.jpg");
+    background-size: cover;       /* eliminar duplicado */
+    background-position: center;
+    background-attachment: fixed; /* parallax CSS (no funciona en todos los móviles) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+
+.Titulo{
+    font-size: 60px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px 40px;
+    background-color: rgba(189, 185, 185, 0.226); /* fondo semitransparente */
+    box-shadow: 0 0 10px rgba(133, 120, 120, 0.5); /* sombra para resaltar el texto */
+    border-radius: 10px;
+    text-align: center;
+}
+.seccion_f{
+    width: 100%;
+    background-color:gray;
+    margin: 0;
+    color: black;
+    padding: 40px 0px;
+}
+.seccion{
+    position: center;
+    width: 100%;
+    background-position: center;
+   background-image: url("../Imagenes/pumas.png");
+   background-size: cover;
+   background-attachment: fixed;
+   justify-content: center;
+   align-items: center;
+}
+section h2, .seccion_1 h2, .seccion_2 h2{
+     font-size: 60px;
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 100px 0px;
+    font-family: 'Times New Roman';
+}
+.seccion_3 h2{
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 250px 0px;
+    font-family: 'Times New Roman';
+}
+.titulos{
+    font-size: 35px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 60px 0px;
+    background-color: gray;
+}
+.parrafos{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: justify;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: gray;
+}
+
+/*replicas de secciones*/
+.seccion_1{
+    position: center;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+   background-image: url("../Imagenes/logo.3.jpg");
+   background-size: cover;
+   background-attachment: fixed;
+   justify-content: center;
+   align-items: center;
+}
+.seccion_2{
+    position: center;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+   background-image: url("../Imagenes/logo.4.jpg");
+   background-size: cover;
+   background-attachment: fixed;
+   justify-content: center;
+   align-items: center;
+}
+.seccion_3{
+    position: center;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+   background-image: url("../Imagenes/logo.5.jpg");
+   background-size: cover;
+   background-attachment: fixed;
+   justify-content: center;
+   align-items: center;
+}
+.foot{
+    width: 100%;
+    background-color:rgba(0,0,0,1);
+    margin-top: 0;
+    width: 100%;
+    padding: 20px 0;
+    position: relative;
+    }
+    .foot_p{
+        color: #fff;
+        text-align: center;
+
+    }
+.marca{
+   background-color: rgb(21, 88, 230,0.7);
+}
